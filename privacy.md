@@ -10,6 +10,8 @@ Sharing: We do not sell or share your data. Files pass through Telegram and are 
 
 Deletion: You can revoke access at https://myaccount.google.com/permissions. To have your stored data deleted, email us.
 
+**Link sharing:** When you request a link, the app sets that file to "anyone with the link can view". You can change or remove this in Google Drive.
+
 Limited Use: Our use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 Contact: btbtradinguae@gmail.com
